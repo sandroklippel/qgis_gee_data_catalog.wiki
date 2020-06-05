@@ -1,7 +1,16 @@
 # TO DO List
 
 - [ ] Automatic apply contrast enhancement when was added an ee.image layer.
-- [ ] Change behavior/default values using QqsSettings (max number of images, max cloudcover, google drive directory, add layer to canvas, search by canvas extent/center).
+- [ ] When does not add layers to canvas show more info about them (show more)
+- [ ] Change behavior/default values using QqsSettings: 
+    - [ ] max number of images (int)
+    - [ ] max cloud cover (int) 
+    - [ ] google drive directory (str)
+    - [ ] add layer to canvas (bool)
+    - [ ] search by canvas extent/center (str)
+    - [ ] epsg to download (canvas or fixed) (str)
+    - [ ] added layers active by default (bool)
+    - [ ] default interval days (int)
 - [ ] Set default gamma correction (change it using QgsSettings too).
 - [ ] Add context menu options for contrast enhancement.
 - [ ] Add context menu option to add same image with different band combinations.
