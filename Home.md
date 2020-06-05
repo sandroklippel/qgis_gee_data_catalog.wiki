@@ -2,5 +2,5 @@
 
 ## Contents
 
-- [Installation](Installation.md) [(pt-br)](Instalacao.md)
-- [Usage](Usage.md)
+- [Installation](Installation) [(pt-br)](Instalacao)
+- [Usage](Usage)
