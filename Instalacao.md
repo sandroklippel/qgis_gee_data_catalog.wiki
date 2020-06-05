@@ -1,5 +1,5 @@
 
-# Guia de instalação
+# Instruções de instalação
 
 ## Requisitos
 
