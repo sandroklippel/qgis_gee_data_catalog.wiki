@@ -1,7 +1,11 @@
 # TO DO List
 
-- [ ] Automatic apply contrast enhancement when was added an ee.image layer.
-- [ ] When does not add layers to canvas show more info about them (show more)
+- [ ] Automatic apply contrast enhancement when was added an ee.image layer (using reducer and add parameters in visualize in EE).
+- [ ] Generalize to add single band and fusion (rgb + pan) images
+- [ ] Change to dockable dialog window
+- [ ] If does not add layers to canvas, show more info about them (show more button)
+- [ ] Set layer title and abstract: info about date, etc
+- [ ] Deactivate icons from raster toolbar (full contrast enhancement)
 - [ ] Change behavior/default values using QqsSettings: 
     - [ ] max number of images (int)
     - [ ] max cloud cover (int) 
@@ -16,8 +20,9 @@
 - [ ] Add context menu option to add same image with different band combinations.
 - [ ] Add context menu option with earth.engine snippet code (to copy/paste).
 - [ ] Docstring all functions and modules.
+- [ ] Add @pyqtSlot decorator in methods
 - [ ] Bypass bad handler layer mechanism of QGIS to restore layers on project read.
-- [ ] Check for a valid EPSG code in Download to GDrive.
+- [ ] Check for a valid EPSG code in search collection and Download to GDrive.
 - [ ] Create icon(s)
 - [ ] Change description in metadata.txt
 - [ ] pt-br translations

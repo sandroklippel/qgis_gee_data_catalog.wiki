@@ -9,7 +9,7 @@
 
 ## Steps
 
-The simplest way to make it work is to install [Google Earth Engine Plugin](https://plugins.qgis.org/plugins/ee_plugin/) first. Alternatively, you can install the python [earthengine-api](https://pypi.org/project/earthengine-api/) and jump to step 3. However, do you have to go through authentication process ourselves.
+The simplest way to make it work is to install [Google Earth Engine Plugin](https://plugins.qgis.org/plugins/ee_plugin/) first. Alternatively, you can install the python [earthengine-api](https://pypi.org/project/earthengine-api/) and jump to step 3. However, do you have to go through authentication process yourself.
 
 1. Go to **Plugins -> Manage and Install Plugins...** select "Google Earth Engine" and click on "Install Plugin" push button:
 
