@@ -19,9 +19,10 @@ A forma mais simples de fazê-lo funcionar é primeiro instalar o [Plugin Google
 
 ![Authenticate](img/authenticate.png)
 
-3. Finalmente, instale o plugin Google Earth Engine Data Catalog. Certifique-se de que a opção "Mostrar também os complementos experimentais (Show also experimental plugins)" em "Opções (Settings) está habilitada":
+3. Finalmente, instale o plugin Google Earth Engine Data Catalog. 
+<!-- 4. Certifique-se de que a opção "Mostrar também os complementos experimentais (Show also experimental plugins)" em "Opções (Settings) está habilitada": -->
 
-![Option experimental plugins](img/showalso.png)
+<!-- ![Option experimental plugins](img/showalso.png) -->
 
 4. Selecione "Google Earth Engine Data Catalog" da lista de plugins e clique no botão "Instalar complemento (Install Plugin)":
 
