@@ -1,4 +1,4 @@
-# ![icon](img/ee_datacatalog.svg = 128x) QGIS Plugin GEE Data Catalog Help Page
+# ![icon](img/ee_datacatalog.svg){:height="36px" width="36px"} QGIS Plugin GEE Data Catalog Help Page
 
 ## Contents
 
