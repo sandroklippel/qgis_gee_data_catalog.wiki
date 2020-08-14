@@ -1,4 +1,4 @@
-# ![icon](img/ee_datacatalog.svg) QGIS Plugin GEE Data Catalog Help Page
+# ![icon](img/icon.png) QGIS Plugin GEE Data Catalog Help Page
 
 ## Contents
 

@@ -9,25 +9,33 @@
 
 ## Passos
 
-A forma mais simples de fazê-lo funcionar é primeiro instalar o [Plugin Google Earth Engine](https://plugins.qgis.org/plugins/ee_plugin/). Alternativamente, pode-se instalar a [API Python EE](https://pypi.org/project/earthengine-api/) e pular diretamente para o passo 3. Entretanto, será necessário realizar o processo de autenticação manualmente.
+Antes da instalação do plugin é necessário obter a [API Python EE](https://pypi.org/project/earthengine-api/) e realizar o processo de autenticação. Os procedimentos para instalação são diferentes no Windows e Linux:
 
-1. Vá para **Complementos -> Gerenciar e Instalar Complementos... (Plugins -> Manage and Install Plugins...)** selecione "Google Earth Engine" e clique no botão "Instalar complemento (Install Plugin)":
+#### Windows
 
-![Install GEE Plugin](img/install_geeplugin.png)
+* Abra o OSGeo4W Shell como administrador (Executar como administrador). Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
 
-2. Pode levar algum tempo para completar a instalação. Uma vez terminada, o navegador internet abrirá automaticamente e solicitará que você faça autenticação com uma conta do Google. Siga as instruções. Copie o código apresentado e cole-o em uma janela como a abaixo:
+![OSGeo4W Shell](img/OSGeo4WShell.png)
+
+* Na janela do OSGeo4W Shell execute o comando `call py3_env.bat`:
+
+![call py3env.bat](img/py3env.png)
+
+* Na sequência, ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install earthengine-api`. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
+
+![All Installed](img/all_installed.png)
+
+* Para autenticação no Google Earth Engine execute o comando `earthengine authenticate`. Uma janela do navegador internet padrão será aberta solicitando logar com uma conta do Google. Após fazer login copie o código apresentado e cole-o na janela do OSGeo4W Shell como no exemplo abaixo:
 
 ![Authenticate](img/authenticate.png)
 
-3. Finalmente, instale o plugin Google Earth Engine Data Catalog. 
-<!-- 4. Certifique-se de que a opção "Mostrar também os complementos experimentais (Show also experimental plugins)" em "Opções (Settings) está habilitada": -->
 
-<!-- ![Option experimental plugins](img/showalso.png) -->
+Finalmente, instale o plugin Google Earth Engine Data Catalog.
 
-4. Selecione "Google Earth Engine Data Catalog" da lista de plugins e clique no botão "Instalar complemento (Install Plugin)":
+* Vá para **Complementos -> Gerenciar e Instalar Complementos... (Plugins -> Manage and Install Plugins...)** e selecione "Google Earth Engine Data Catalog" da lista de plugins e clique no botão "Instalar complemento (Install Plugin)":
 
 ![Install GEE Data](img/install_geedata.png)
 
-5. Feito! Acesse na barra de menus em "Complementos (Plugins)":
+* Ao finalizar a instalação ele estará disponível na barra de menus em "Complementos (Plugins)":
 
 ![Plugins menu](img/pluginmenu.png)
