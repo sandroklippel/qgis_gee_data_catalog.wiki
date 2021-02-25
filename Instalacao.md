@@ -3,8 +3,8 @@
 
 ## Requisitos
 
- - QGIS versão 3.10 or superior
- - Conexão com Internet (para instalar e usar)
+ - QGIS versão 3.16 (preferencialmente) ou 3.10 (mínimo).
+ - Conexão com Internet (para instalar e usar).
  - Uma conta ativa no Google Earth Engine. Se você não tem uma, inscreva-se aqui: https://earthengine.google.com/signup/.
 
 ## Passos
@@ -13,7 +13,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 #### Windows
 
-* Abra o OSGeo4W Shell como administrador (Executar como administrador). Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
+* Abra o OSGeo4W Shell como administrador (É importante executar como administrador). Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
 
 ![OSGeo4W Shell](img/OSGeo4WShell.png)
 
@@ -21,7 +21,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 ![call py3env.bat](img/py3env.png)
 
-* Na sequência, ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install earthengine-api`. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
+* Na sequência, ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install --upgrade pip`. Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
 
 ![All Installed](img/all_installed.png)
 
