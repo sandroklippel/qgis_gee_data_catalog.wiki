@@ -21,7 +21,11 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 ![call py3env.bat](img/py3env.png)
 
-* Na sequência, ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install --upgrade pip`. Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
+* Caso `py3_env.bat` não for encontrado ou reconhecido como na janela abaixo, ignore e continue no próximo passo:
+
+![osgeo4wshell_naoencontrado](https://user-images.githubusercontent.com/33760784/168841748-ec260d73-06cb-4bde-9e40-3daf795dd994.png)
+
+* Ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install --upgrade pip`. Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
 
 ![All Installed](img/all_installed.png)
 
