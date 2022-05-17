@@ -34,10 +34,9 @@ Finalmente, instale o plugin Google Earth Engine Data Catalog.
 
 * Vá para **Complementos -> Gerenciar e Instalar Complementos... (Plugins -> Manage and Install Plugins...)** e selecione "Google Earth Engine Data Catalog" da lista de plugins e clique no botão "Instalar complemento (Install Plugin)":
 
-![plugins](https://user-images.githubusercontent.com/33760784/168838275-e0e63ac2-8551-41ba-b430-1755e83413ca.png)
+![qgis_gee_datacatalog](https://user-images.githubusercontent.com/33760784/168839542-a2e9407f-0cc9-4278-969c-d51aee5dbd35.png)
 
 * Ao finalizar a instalação ele estará disponível na barra de menus em "Complementos (Plugins)":
 
-![plugins](https://user-images.githubusercontent.com/33760784/168837948-8ee5fb00-4ba1-4215-a7eb-c167fc1855b3.png)
-
+![plugins](https://user-images.githubusercontent.com/33760784/168839451-4ff7042b-afca-4f3f-8e33-9b542f0d05cc.png)
 )
