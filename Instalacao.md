@@ -69,8 +69,19 @@ Será necessário informar a senha de superusuário (root) e confirmar teclando 
 
 ![EE-api](https://user-images.githubusercontent.com/33760784/197589532-9955fb9c-5466-442f-a69b-2c7739c3f52a.png)
 
-3. Para autenticação no Google Earth Engine execute o comando `python3` no shell e siga as instruções a partir do passo 4 do **Windows**.
+3. Para autenticação no Google Earth Engine execute o comando `python3` no shell e siga as instruções a partir do passo 4 do **Windows**:
 
 ![Linux Auth](https://user-images.githubusercontent.com/33760784/197591225-7556aa69-a0f9-4629-90ac-c61ca25941ed.png)
+
+## Instalação do plugin no QGIS (Windows e Linux)
+
+1. Executar "Gerenciar e Instalar Complementos..." no menu Complementos:
+
+![menu](https://user-images.githubusercontent.com/33760784/197593247-5123d22e-54ba-4999-84a1-00eb27eb8968.png)
+
+2. Na barra de busca da janela "Complementos" digite `earth engine`. Selecione o complemento "Google Earth Engine Data Catalog" e em seguida clique em "Instalar Complemento":
+
+![plugin](https://user-images.githubusercontent.com/33760784/197593873-f3a3e1d4-269a-4c8d-98e8-c2efa12b2fe7.png)
+
 
 
