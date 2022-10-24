@@ -25,10 +25,11 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 ![Earth Engine API](https://user-images.githubusercontent.com/33760784/197526716-01670bfd-8521-439a-a59a-69bf258d4f4c.png)
 
-* Para autenticação no Google Earth Engine execute o comando `earthengine authenticate --auth_mode=paste`. Uma janela do navegador internet padrão será aberta solicitando logar com uma conta do Google. Após fazer login copie o código apresentado e cole-o na janela do OSGeo4W Shell como no exemplo abaixo:
+* Para autenticação no Google Earth Engine execute o comando `python` na janela do OSGeo4W Shell e a seguinte sequência de comandos após o prompt `>>>`:
+`import ee`
+`ee.Authenticate(auth_mode='notebook')`
 
-![Authenticate](img/authenticate.png)
-
+![image](https://user-images.githubusercontent.com/33760784/197537287-d0b0b8de-e8f6-41c7-9052-6c3a0c9b1461.png)
 
 Finalmente, instale o plugin Google Earth Engine Data Catalog.
 
