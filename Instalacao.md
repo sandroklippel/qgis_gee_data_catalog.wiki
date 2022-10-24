@@ -38,9 +38,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 * Ao executar o comando de autenticação, uma nova janela ou aba do navegador internet será aberta para geração de um token: 
 
-![image](https://user-images.githubusercontent.com/33760784/197559902-cfd91bd6-80b9-4fc7-ad96-2f4c523647bc.png)
-![image](https://user-images.githubusercontent.com/33760784/197560393-405c9c9b-6478-44e9-b0e8-8216d0c4b6e4.png)
-
+![GEE](https://user-images.githubusercontent.com/33760784/197560393-405c9c9b-6478-44e9-b0e8-8216d0c4b6e4.png)
 
 * Se necessário, crie um novo projeto em "CHOOSE PROJECT". Concorde com os termos de uso e tecle em "GENERATE TOKEN". Escolha a conta ativa no Google Earth Engine e siga as instruções. 
 
@@ -50,8 +48,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 * Na janela do OSGeo4W Shell posicione o cursor após "Enter verification code:" e pressione as teclas [CTRL+V] para colar o código. Após pressione [ENTER]:
 
-![image](https://user-images.githubusercontent.com/33760784/197552762-23796378-e80d-48e8-bcca-06d5ac752cf8.png)
-
+![Code](https://user-images.githubusercontent.com/33760784/197552762-23796378-e80d-48e8-bcca-06d5ac752cf8.png)
 
 Finalmente, instale o plugin Google Earth Engine Data Catalog.
 
