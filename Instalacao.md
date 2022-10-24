@@ -26,8 +26,9 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 ![Earth Engine API](https://user-images.githubusercontent.com/33760784/197526716-01670bfd-8521-439a-a59a-69bf258d4f4c.png)
 
 * Para autenticação no Google Earth Engine execute o comando `python` na janela do OSGeo4W Shell e a seguinte sequência de comandos após o prompt `>>>`:
- - `import ee`
- - `ee.Authenticate(auth_mode='notebook')`
+
+python`import ee
+`ee.Authenticate(auth_mode='notebook')`
 
 Tecle [ENTER] após digitar cada linha. 
 
