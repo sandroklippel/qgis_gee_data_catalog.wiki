@@ -13,7 +13,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 #### Windows
 
-* Abra o OSGeo4W Shell como administrador (É importante executar como administrador). Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
+* Abra o OSGeo4W Shell. Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
 
 ![OSGeo4W Shell](img/OSGeo4WShell.png)
 
