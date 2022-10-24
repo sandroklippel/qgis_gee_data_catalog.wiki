@@ -15,19 +15,15 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 * Abra o OSGeo4W Shell. Normalmente ele está disponível como um atalho no Desktop e também no Menu Iniciar:
 
-![OSGeo4W Shell](img/OSGeo4WShell.png)
+![Menu Iniciar](https://user-images.githubusercontent.com/33760784/197525071-12905d65-5142-4389-b99a-27f59213197c.png)
 
-* Na janela do OSGeo4W Shell execute o comando `call py3_env.bat`:
+* Na janela do OSGeo4W Shell, execute o comando `python -m pip install --upgrade pip`: 
 
-![call py3env.bat](img/py3env.png)
+![Upgrade pip](https://user-images.githubusercontent.com/33760784/197525664-a5da075c-465a-44e5-b6ed-65bb8257ba7d.png)
 
-* Caso `py3_env.bat` não for encontrado ou reconhecido como na janela abaixo, ignore e continue no próximo passo:
+* Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo:
 
-![osgeo4wshell_naoencontrado](https://user-images.githubusercontent.com/33760784/168841748-ec260d73-06cb-4bde-9e40-3daf795dd994.png)
-
-* Ainda na janela do OSGeo4W Shell, execute o comando `python -m pip install --upgrade pip`. Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo. Ao finalizar será apresentada uma tela como abaixo:
-
-![All Installed](img/all_installed.png)
+![Earth Engine API](https://user-images.githubusercontent.com/33760784/197526716-01670bfd-8521-439a-a59a-69bf258d4f4c.png)
 
 * Para autenticação no Google Earth Engine execute o comando `earthengine authenticate --auth_mode=paste`. Uma janela do navegador internet padrão será aberta solicitando logar com uma conta do Google. Após fazer login copie o código apresentado e cole-o na janela do OSGeo4W Shell como no exemplo abaixo:
 
