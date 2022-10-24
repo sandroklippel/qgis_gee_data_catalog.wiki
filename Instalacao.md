@@ -21,13 +21,15 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 ![Upgrade pip](https://user-images.githubusercontent.com/33760784/197525664-a5da075c-465a-44e5-b6ed-65bb8257ba7d.png)
 
-* Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo:
+* Após a atualização do módulo pip, execute o comando `python -m pip install earthengine-api --user` para instalar a API. O download e instalação dos módulos necessários pode levar algum tempo:
 
 ![Earth Engine API](https://user-images.githubusercontent.com/33760784/197526716-01670bfd-8521-439a-a59a-69bf258d4f4c.png)
 
 * Para autenticação no Google Earth Engine execute o comando `python` na janela do OSGeo4W Shell e a seguinte sequência de comandos após o prompt `>>>`:
-`import ee`
-`ee.Authenticate(auth_mode='notebook')`
+ - `import ee`
+ - `ee.Authenticate(auth_mode='notebook')`
+
+Tecle [ENTER] após digitar cada linha. 
 
 ![image](https://user-images.githubusercontent.com/33760784/197537287-d0b0b8de-e8f6-41c7-9052-6c3a0c9b1461.png)
 
