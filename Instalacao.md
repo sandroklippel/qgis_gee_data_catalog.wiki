@@ -57,12 +57,20 @@ A autenticação é válida por uma semana, após esse período será necessári
 
 1. Abra o shell do linux, digite os seguintes comandos:
 ```
-sudo apt update
-sudo apt upgrade
-sudo apt install python3-pip
+$ sudo apt update
+$ sudo apt upgrade
+$ sudo apt install python3-pip
 ```
-Será necessário informar a senha de superusuário (root) e confirmar teclando **[ENTER]**.
+Será necessário informar a senha de superusuário (root) e confirmar teclando **[ENTER]**:
 
 ![Install pip](https://user-images.githubusercontent.com/33760784/197587566-fbb0499b-03a7-48c6-a492-0c4721e07ebd.png)
+
+2. Ainda no shell do linux digite `pip3 install earthengine-api --user`:
+
+![EE-api](https://user-images.githubusercontent.com/33760784/197589532-9955fb9c-5466-442f-a69b-2c7739c3f52a.png)
+
+3. Para autenticação no Google Earth Engine execute o comando `python3` no shell e siga as instruções a partir do passo 4 do **Windows**.
+
+![Linux Auth](https://user-images.githubusercontent.com/33760784/197591225-7556aa69-a0f9-4629-90ac-c61ca25941ed.png)
 
 
