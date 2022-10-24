@@ -53,15 +53,16 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 11. O processo de instalação e autenticação foram finalizados. 
 A autenticação é válida por uma semana, após esse período será necessário repetir os passos 4-10 para realizar uma nova autenticação.  
 
-### Linux
+### Linux (Ubuntu e derivados)
+
+1. Abra o shell do linux, digite os seguintes comandos:
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install python3-pip
+```
+Será necessário informar a senha de superusuário (root) e confirmar teclando **[ENTER]**.
+
+![Install pip](https://user-images.githubusercontent.com/33760784/197587566-fbb0499b-03a7-48c6-a492-0c4721e07ebd.png)
 
 
-
-* Vá para **Complementos -> Gerenciar e Instalar Complementos... (Plugins -> Manage and Install Plugins...)** e selecione "Google Earth Engine Data Catalog" da lista de plugins e clique no botão "Instalar complemento (Install Plugin)":
-
-![qgis_gee_datacatalog](https://user-images.githubusercontent.com/33760784/168839542-a2e9407f-0cc9-4278-969c-d51aee5dbd35.png)
-
-* Ao finalizar a instalação ele estará disponível na barra de menus em "Complementos (Plugins)":
-
-![plugins](https://user-images.githubusercontent.com/33760784/168839451-4ff7042b-afca-4f3f-8e33-9b542f0d05cc.png)
-)
