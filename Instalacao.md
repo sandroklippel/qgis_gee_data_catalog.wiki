@@ -32,7 +32,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 >>> ee.Authenticate(auth_mode='notebook')
 ```
 
-Tecle [ENTER] após digitar cada linha. 
+Não esquecer de teclar [ENTER] após o término de cada linha. A janela do OSGeo4W Shell terá a seguinte aparência:
 
 ![image](https://user-images.githubusercontent.com/33760784/197537287-d0b0b8de-e8f6-41c7-9052-6c3a0c9b1461.png)
 
