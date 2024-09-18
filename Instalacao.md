@@ -27,30 +27,18 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 
 ```
 >>> import ee
->>> ee.Authenticate(auth_mode='notebook')
+>>> ee.Authenticate()
 ```
 
 5. Não esquecer de teclar **[ENTER]** após o término de cada linha. A janela do OSGeo4W Shell terá a seguinte aparência:
 
 ![Python](https://user-images.githubusercontent.com/33760784/197537287-d0b0b8de-e8f6-41c7-9052-6c3a0c9b1461.png)
 
-6. Ao executar o comando de autenticação, uma nova janela ou aba do navegador internet será aberta para geração de um token: 
+6. Ao executar o comando de autenticação, uma nova janela ou aba do navegador internet será aberta. Siga as instruções dessa janela. 
 
-![GEE](https://user-images.githubusercontent.com/33760784/197560393-405c9c9b-6478-44e9-b0e8-8216d0c4b6e4.png)
+7. A mensagem `Successfully saved authorization token` será exibida. Digite `>>> exit()` e feche a janela do OSGeo4W Shell.
 
-7. Se necessário, crie um novo projeto em "CHOOSE PROJECT". Concorde com os termos de uso e tecle em "GENERATE TOKEN". Escolha a conta ativa no Google Earth Engine e siga as instruções. 
-
-8. Confirme que a aplicação é confiável. Será exibida uma tela com um código de confirmação. Copie o código:
-
-![Token](https://user-images.githubusercontent.com/33760784/197560037-7d7086f7-5258-4fff-a0b0-b278248e60ec.png)
-
-9. Na janela do OSGeo4W Shell posicione o cursor após "Enter verification code:" e pressione as teclas **[CTRL+V]** para colar o código. Após pressione **[ENTER]**:
-
-![Code](https://user-images.githubusercontent.com/33760784/197552762-23796378-e80d-48e8-bcca-06d5ac752cf8.png)
-
-10. A mensagem `Successfully saved authorization token` será exibida. Digite `>>> exit()` e feche a janela do OSGeo4W Shell.
-
-11. O processo de instalação e autenticação foram finalizados. 
+8. O processo de instalação e autenticação foram finalizados. 
 A autenticação é válida por uma semana, após esse período será necessário repetir os passos 4-10 para realizar uma nova autenticação.  
 
 ### Linux (Ubuntu e derivados)
