@@ -30,9 +30,7 @@ Antes da instalação do plugin é necessário obter a [API Python EE](https://p
 >>> ee.Authenticate()
 ```
 
-5. Não esquecer de teclar **[ENTER]** após o término de cada linha. A janela do OSGeo4W Shell terá a seguinte aparência:
-
-![Python](https://user-images.githubusercontent.com/33760784/197537287-d0b0b8de-e8f6-41c7-9052-6c3a0c9b1461.png)
+5. Não esquecer de teclar **[ENTER]** após o término de cada linha. 
 
 6. Ao executar o comando de autenticação, uma nova janela ou aba do navegador internet será aberta. Siga as instruções dessa janela. 
 
